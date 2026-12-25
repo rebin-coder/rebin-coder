@@ -1,7 +1,7 @@
 <div align="center">
   <h1>Hi there, I'm Rebin Coder 👋</h1>
-  <p><b>Frontend & Web Developer from Kurdistan</b></p>
-  <p>Passionate about crafting clean, dark-themed, and interactive web applications.</p>
+  <p><b>Web Developer from Kurdistan</b></p>
+  <p>Passionate about crafting clean, dark-themed, and interactive web applications using modern frontend & backend technologies.</p>
 </div>
 
 ---
@@ -10,7 +10,7 @@
 
 - 💻 **Focus:** Building modern, responsive, and mobile-first web experiences.
 - 🎨 **Style:** Big fan of sleek dark themes, smooth animations, and minimalist UI/UX.
-- 🧠 **Exploring:** Browser-based AI tools (TensorFlow.js), interactive web apps, and modern JavaScript.
+- 🧠 **Languages & Exploring:** Working with JavaScript, PHP, Python, and browser-based AI tools (TensorFlow.js).
 - 📍 **Location:** Kurdistan
 
 ---
@@ -21,6 +21,8 @@
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/TensorFlow.js-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub%20Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white" />
 </p>
