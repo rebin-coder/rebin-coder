@@ -37,7 +37,7 @@
 - 💕 **[Interactive Love Page](https://github.com/rebin-coder/love)** — Playful Kurdish romantic web page with animations & a runaway button.
 - 🤖 **[Telegram Store Order Bot](https://github.com/rebin-coder/telegram-store-order-bot)** — Modular e-commerce bot with Python, SQLite, interactive cart, promo codes, and an in-chat Admin Panel.
 ---
-
+- ⚡ **[Mini CRM (PHP & MySQL)](https://github.com/rebin-coder/mini-crm-php)** — Full-featured dark CRM with Auth, Chart.js, printable invoices, CSV import/export, WhatsApp links, Trash & REST API.
 ### 📊 GitHub Stats
 
 <div align="center">
