@@ -35,7 +35,7 @@
 - 🧬 **[Biology Quiz App](https://github.com/rebin-coder/biology-quiz)** — Interactive dark-themed quiz web app with a companion Admin JSON Editor.
 - ⚡ **[Zues Shop](https://github.com/rebin-coder/zues-shop-crypto)** — Ultra-dark crypto landing page & order interface with Telegram integration.
 - 💕 **[Interactive Love Page](https://github.com/rebin-coder/love)** — Playful Kurdish romantic web page with animations & a runaway button.
-
+- 🤖 **[Telegram Store Order Bot](https://github.com/rebin-coder/telegram-store-order-bot)** — Modular e-commerce bot with Python, SQLite, interactive cart, promo codes, and an in-chat Admin Panel.
 ---
 
 ### 📊 GitHub Stats
